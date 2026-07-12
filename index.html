@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kléber Erbes — Desenvolvedor</title>
+<meta name="description" content="Portfólio de Kléber Erbes: desenvolvedor que constrói software de verdade para negócios de verdade.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="spot" aria-hidden="true"></div>
+
+<header>
+  <div class="logo">Kléber<em>.</em>Erbes</div>
+  <nav>
+    <a href="#sobre" data-pt="Sobre" data-en="About">Sobre</a>
+    <a href="#projetos" data-pt="Projetos" data-en="Projects">Projetos</a>
+    <a href="#skills" data-pt="Skills" data-en="Skills">Skills</a>
+    <a href="#contato" data-pt="Contato" data-en="Contact">Contato</a>
+    <button id="langBtn" aria-label="Switch language">EN</button>
+  </nav>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <p class="hero-eyebrow" data-pt="Desenvolvedor · Santa Catarina, Brasil" data-en="Developer · Santa Catarina, Brazil">Desenvolvedor · Santa Catarina, Brasil</p>
+  <h1 class="hero-name" id="heroName">
+    <span class="ln">KLÉBER</span>
+    <span class="ln">ERBES</span>
+  </h1>
+  <p class="hero-sub"
+     data-pt="Eu construo <strong>software de verdade</strong> para resolver <strong>problemas de verdade</strong> — do balcão do restaurante até a tela do cinema."
+     data-en="I build <strong>real software</strong> to solve <strong>real problems</strong> — from the restaurant counter to the movie screen.">
+     Eu construo <strong>software de verdade</strong> para resolver <strong>problemas de verdade</strong> — do balcão do restaurante até a tela do cinema.</p>
+  <div class="hero-cta">
+    <a class="btn primary" href="#projetos" data-pt="Ver projetos ↓" data-en="See projects ↓">Ver projetos ↓</a>
+    <a class="btn" href="#contato" data-pt="Fale comigo" data-en="Contact me">Fale comigo</a>
+  </div>
+
+  <svg class="stamp" viewBox="0 0 150 150" aria-hidden="true">
+    <defs><path id="circ" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs>
+    <circle cx="75" cy="75" r="72" fill="none" stroke="var(--ink)" stroke-width="3"/>
+    <circle cx="75" cy="75" r="44" fill="none" stroke="var(--ink)" stroke-width="2" stroke-dasharray="4 4"/>
+    <text><textPath href="#circ" class="stampTxt" data-pt="CÓDIGO FEITO À MÃO • DIRETO DA COZINHA • " data-en="HANDMADE CODE • STRAIGHT FROM THE KITCHEN • ">CÓDIGO FEITO À MÃO • DIRETO DA COZINHA • </textPath></text>
+    <text x="75" y="87" text-anchor="middle" class="mid">{K}</text>
+  </svg>
+</div>
+
+<!-- TICKER -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track" id="tickerTrack"></div>
+</div>
+
+<!-- SOBRE -->
+<section id="sobre">
+  <span class="sec-tag" data-pt="Quem sou" data-en="Who I am">Quem sou</span>
+  <h2 class="sec-title reveal" data-pt="Sobre mim" data-en="About me">Sobre mim</h2>
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <p data-pt="Meu caminho na programação começou de um jeito diferente: <strong>dentro de um restaurante</strong>. No Restaurante do Mário, eu vi de perto os problemas reais do dia a dia — pedidos anotados no papel, filas no balcão, impressão manual de comandas. Em vez de esperar uma solução pronta, decidi construir a minha."
+         data-en="My path into programming started in an unusual place: <strong>inside a restaurant</strong>. At Restaurante do Mário, I saw real everyday problems up close — orders written on paper, lines at the counter, receipts printed by hand. Instead of waiting for an off-the-shelf solution, I decided to build my own.">
+         Meu caminho na programação começou de um jeito diferente: <strong>dentro de um restaurante</strong>. No Restaurante do Mário, eu vi de perto os problemas reais do dia a dia — pedidos anotados no papel, filas no balcão, impressão manual de comandas. Em vez de esperar uma solução pronta, decidi construir a minha.</p>
+      <p data-pt="Desenvolvi o site de pedidos do restaurante, a <strong>comanda online</strong> usada no balcão e toda a integração com impressora térmica — um sistema completo que roda em produção todos os dias. Depois veio o <strong>Pitaco</strong>, meu app de recomendações de filmes e séries com inteligência artificial."
+         data-en="I built the restaurant's ordering website, the <strong>online order pad</strong> used at the counter, and the full thermal printer integration — a complete system running in production every single day. Then came <strong>Pitaco</strong>, my AI-powered movie and series recommendation app.">
+         Desenvolvi o site de pedidos do restaurante, a <strong>comanda online</strong> usada no balcão e toda a integração com impressora térmica — um sistema completo que roda em produção todos os dias. Depois veio o <strong>Pitaco</strong>, meu app de recomendações de filmes e séries com inteligência artificial.</p>
+      <p data-pt="Em 2026 iniciei a faculdade de <strong>Engenharia de Software</strong> para transformar essa prática em base sólida. Meu objetivo é simples: continuar criando ferramentas que as pessoas realmente usam."
+         data-en="In 2026 I started my <strong>Software Engineering</strong> degree to turn that hands-on experience into a solid foundation. My goal is simple: keep building tools people actually use.">
+         Em 2026 iniciei a faculdade de <strong>Engenharia de Software</strong> para transformar essa prática em base sólida. Meu objetivo é simples: continuar criando ferramentas que as pessoas realmente usam.</p>
+    </div>
+    <aside class="fact-card reveal">
+      <h3 data-pt="Ficha rápida" data-en="Quick facts">Ficha rápida</h3>
+      <ul>
+        <li data-pt="Engenharia de Software — desde 2026" data-en="Software Engineering — since 2026">Engenharia de Software — desde 2026</li>
+        <li data-pt="Sistema em produção: Restaurante do Mário" data-en="System in production: Restaurante do Mário">Sistema em produção: Restaurante do Mário</li>
+        <li data-pt="App próprio com IA: Pitaco" data-en="Own AI app: Pitaco">App próprio com IA: Pitaco</li>
+        <li data-pt="Português nativo · Inglês intermediário" data-en="Native Portuguese · Intermediate English">Português nativo · Inglês intermediário</li>
+        <li data-pt="Santa Catarina, Brasil" data-en="Santa Catarina, Brazil">Santa Catarina, Brasil</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<!-- PROJETOS -->
+<section id="projetos">
+  <span class="sec-tag" data-pt="O que eu construí" data-en="What I've built">O que eu construí</span>
+  <h2 class="sec-title reveal" data-pt="Projetos" data-en="Projects">Projetos</h2>
+  <div class="proj-grid">
+
+    <article class="proj reveal tilt">
+      <div class="proj-banner banner-rdm" aria-hidden="true">
+        <div class="strip">MARMITAS • PEDIDOS • COMANDA • IMPRESSÃO • MARMITAS • PEDIDOS • COMANDA • IMPRESSÃO •&nbsp;</div>
+      </div>
+      <div class="proj-head">
+        <span class="proj-badge badge-live" data-pt="No ar" data-en="Live">No ar</span>
+        <span class="proj-num" data-pt="Projeto 01 — Sistema completo" data-en="Project 01 — Full system">Projeto 01 — Sistema completo</span>
+        <h3>Restaurante <span>do Mário</span></h3>
+      </div>
+      <div class="proj-body">
+        <p data-pt="Sistema completo de gestão que eu construí do zero e que roda todos os dias no restaurante: site de pedidos de marmita para clientes, comanda digital para o balcão, painel administrativo e impressão automática na cozinha."
+           data-en="A complete management system I built from scratch, running every day at the restaurant: a customer ordering site, a digital order pad for the counter, an admin panel, and automatic kitchen printing.">
+           Sistema completo de gestão que eu construí do zero e que roda todos os dias no restaurante: site de pedidos de marmita para clientes, comanda digital para o balcão, painel administrativo e impressão automática na cozinha.</p>
+        <ul class="proj-feats">
+          <li data-pt="Site de pedidos com cardápio dinâmico e preços automáticos" data-en="Ordering site with dynamic menu and automatic pricing">Site de pedidos com cardápio dinâmico e preços automáticos</li>
+          <li data-pt="Comanda online para pedidos no balcão (mobile)" data-en="Online order pad for counter orders (mobile)">Comanda online para pedidos no balcão (mobile)</li>
+          <li data-pt="Impressão térmica automática na cozinha (ESC/POS)" data-en="Automatic thermal printing in the kitchen (ESC/POS)">Impressão térmica automática na cozinha (ESC/POS)</li>
+          <li data-pt="Painel admin com histórico, resumos e exportação" data-en="Admin panel with history, summaries and export">Painel admin com histórico, resumos e exportação</li>
+        </ul>
+        <div class="proj-actions">
+          <a class="btn primary" href="https://www.restaurantedomario.com.br/" target="_blank" rel="noopener" data-pt="Ver ao vivo ↗" data-en="View live ↗">Ver ao vivo ↗</a>
+        </div>
+        <div class="proj-tags">
+          <span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">Google Apps Script</span><span class="tag">HTML/CSS</span><span class="tag">ESC/POS</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="proj reveal tilt">
+      <div class="proj-banner banner-pit" aria-hidden="true">
+        <div class="strip">FILMES • SÉRIES • IA • RECOMENDAÇÕES • FILMES • SÉRIES • IA • RECOMENDAÇÕES •&nbsp;</div>
+      </div>
+      <div class="proj-head">
+        <span class="proj-badge badge-live" data-pt="Em produção" data-en="In production">Em produção</span>
+        <span class="proj-num" data-pt="Projeto 02 — App com IA" data-en="Project 02 — AI app">Projeto 02 — App com IA</span>
+        <h3>Pitaco<span>.</span></h3>
+      </div>
+      <div class="proj-body">
+        <p data-pt="Meu app de recomendações de filmes e séries com inteligência artificial. Você conta o que está a fim de assistir — o clima, o gênero, o humor do dia — e o Pitaco devolve sugestões sob medida, com uma estética inspirada no cinema."
+           data-en="My AI-powered movie and series recommendation app. You describe what you feel like watching — the mood, the genre, the vibe of the day — and Pitaco returns tailored suggestions, wrapped in a cinema-inspired look.">
+           Meu app de recomendações de filmes e séries com inteligência artificial. Você conta o que está a fim de assistir — o clima, o gênero, o humor do dia — e o Pitaco devolve sugestões sob medida, com uma estética inspirada no cinema.</p>
+        <ul class="proj-feats">
+          <li data-pt="Recomendações personalizadas geradas por IA" data-en="Personalized AI-generated recommendations">Recomendações personalizadas geradas por IA</li>
+          <li data-pt="Interface com estética de cinema" data-en="Cinema-inspired interface">Interface com estética de cinema</li>
+          <li data-pt="Construído em React, do design ao deploy" data-en="Built in React, from design to deploy">Construído em React, do design ao deploy</li>
+          <li data-pt="Publicado e disponível para todos" data-en="Published and available to everyone">Publicado e disponível para todos</li>
+        </ul>
+        <div class="proj-actions">
+          <a class="btn primary" href="https://pitaco-three.vercel.app/" target="_blank" rel="noopener" data-pt="Ver ao vivo ↗" data-en="View live ↗">Ver ao vivo ↗</a>
+        </div>
+        <div class="proj-tags">
+          <span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">IA / LLM</span><span class="tag">UI Design</span>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <span class="sec-tag" data-pt="Caixa de ferramentas" data-en="Toolbox">Caixa de ferramentas</span>
+  <h2 class="sec-title reveal" data-pt="Skills" data-en="Skills">Skills</h2>
+  <div class="skill-wall reveal">
+    <span class="skill">JavaScript</span>
+    <span class="skill">React</span>
+    <span class="skill">Node.js</span>
+    <span class="skill">HTML &amp; CSS</span>
+    <span class="skill">Google Apps Script</span>
+    <span class="skill" data-pt="Integração com IA" data-en="AI Integration">Integração com IA</span>
+    <span class="skill" data-pt="Automação" data-en="Automation">Automação</span>
+    <span class="skill">Git &amp; GitHub</span>
+    <span class="skill" data-pt="Impressão térmica" data-en="Thermal printing">Impressão térmica</span>
+    <span class="skill">UI Design</span>
+  </div>
+  <p class="lang-note" data-pt="🇧🇷 Português nativo · 🇺🇸 Inglês intermediário" data-en="🇧🇷 Native Portuguese · 🇺🇸 Intermediate English">🇧🇷 Português nativo · 🇺🇸 Inglês intermediário</p>
+</section>
+
+<!-- CONTATO -->
+<section id="contato">
+  <span class="sec-tag" data-pt="Bora conversar?" data-en="Let's talk?">Bora conversar?</span>
+  <h2 class="sec-title reveal" data-pt="Contato" data-en="Contact">Contato</h2>
+  <div class="contact-grid">
+    <div class="contact-links reveal">
+      <a class="clink" href="mailto:klebererbes70@gmail.com">
+        <span class="ico">@</span>
+        <span><b>E-mail</b><span>klebererbes70@gmail.com</span></span>
+      </a>
+      <a class="clink" href="https://wa.me/5547996690933" target="_blank" rel="noopener">
+        <span class="ico">W</span>
+        <span><b>WhatsApp</b><span>+55 (47) 99669-0933</span></span>
+      </a>
+      <a class="clink" href="https://github.com/KleberErbes" target="_blank" rel="noopener">
+        <span class="ico">&lt;/&gt;</span>
+        <span><b>GitHub</b><span>github.com/KleberErbes</span></span>
+      </a>
+      <a class="clink" href="https://www.linkedin.com/in/kl%C3%A9ber-erbes-2a78003b4/" target="_blank" rel="noopener">
+        <span class="ico">in</span>
+        <span><b>LinkedIn</b><span>Kléber Erbes</span></span>
+      </a>
+    </div>
+    <form id="contactForm" class="reveal">
+      <div>
+        <label for="fname" data-pt="Seu nome" data-en="Your name">Seu nome</label>
+        <input id="fname" type="text" required style="width:100%;margin-top:6px">
+      </div>
+      <div>
+        <label for="fmsg" data-pt="Sua mensagem" data-en="Your message">Sua mensagem</label>
+        <textarea id="fmsg" rows="5" required style="width:100%;margin-top:6px"></textarea>
+      </div>
+      <button type="submit" class="btn primary" data-pt="Enviar pelo WhatsApp →" data-en="Send via WhatsApp →">Enviar pelo WhatsApp →</button>
+      <p class="form-note" data-pt="A mensagem abre direto no meu WhatsApp — sem cadastro, sem espera." data-en="Your message opens straight in my WhatsApp — no sign-up, no waiting.">A mensagem abre direto no meu WhatsApp — sem cadastro, sem espera.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Kléber Erbes</p>
+  <p data-pt="Feito à mão, com <em>código</em> e café" data-en="Handmade, with <em>code</em> and coffee">Feito à mão, com <em>código</em> e café</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
